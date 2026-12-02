@@ -13,3 +13,7 @@ In the 2023–2024 pilot, 139 eligible adults without health insurance gave a va
 3. Open `nhis-concussion-care.Rproj` in RStudio, open `01_run_pilot.R`, and click **Source**.
 
 The script writes the pilot count and a summary of missing covariate data to `results/`. The reasoning behind the survey year choice is in [`results/survey_year_decision.md`](results/survey_year_decision.md).
+## License
+
+The analysis code is available under the [MIT License](LICENSE).
+NHIS data are available from the National Center for Health Statistics.
