@@ -91,9 +91,10 @@ sensitivity_rows <- do.call(rbind, lapply(names(sensitivity), function(name) {
   } else {
     "Not estimable"
   }
+  width <- if (result$status == "estimated") one_decimal(result$ci_width_pp) else "NA"
   c(
     sensitivity[[name]], count(result$analytic_records), count(result$n_uninsured),
-    gsub("([ (]|^)-(?=[0-9])", "\\1−", interval, perl = TRUE), count(result$failed_fits)
+    gsub("([ (]|^)-(?=[0-9])", "\\1−", interval, perl = TRUE), width, count(result$failed_fits)
   )
 }))
 
@@ -161,9 +162,9 @@ supplement <- c(
   ),
   markdown_table(
     "Table S6. Additional prespecified sensitivity analyses",
-    c("Model", "Total, n", "Uninsured, n", "Difference, pp (95% CI)", "Failed fits"),
+    c("Model", "Total, n", "Uninsured, n", "Difference, pp (95% CI)", "CI width, pp", "Failed fits"),
     sensitivity_rows,
-    "Differences in model-estimated probabilities are standardized to the uninsured adults in each analysis. Confidence limits are rounded to one decimal. The precision rule uses the unrounded interval width. pp, percentage points. CI, confidence interval."
+    "Differences in model-estimated probabilities are standardized to the uninsured adults in each analysis. Confidence limits and widths are rounded to one decimal. The prespecified precision limit of 20 pp uses the unrounded interval width. pp, percentage points. CI, confidence interval."
   )
 )
 writeLines(enc2utf8(supplement), "docs/online_supplement.md", useBytes = TRUE)
