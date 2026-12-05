@@ -1,0 +1,41 @@
+"covariate","level","insurance","n_full_sample","min_n_positive_weight","n_replicates_with_zero"
+"age_group","18–34","Uninsured",86,84,0
+"age_group","35–49","Uninsured",67,66,0
+"age_group","50–64","Uninsured",41,40,0
+"age_group","65+","Uninsured",2,1,0
+"age_group","18–34","Insured",545,539,0
+"age_group","35–49","Insured",487,482,0
+"age_group","50–64","Insured",535,529,0
+"age_group","65+","Insured",888,882,0
+"sex","Male","Uninsured",91,88,0
+"sex","Female","Uninsured",105,103,0
+"sex","Male","Insured",1011,1004,0
+"sex","Female","Insured",1444,1433,0
+"hispanic","Yes","Uninsured",48,46,0
+"hispanic","No","Uninsured",148,145,0
+"hispanic","Yes","Insured",286,280,0
+"hispanic","No","Insured",2169,2152,0
+"survey_year","2023","Uninsured",59,57,0
+"survey_year","2024","Uninsured",77,74,0
+"survey_year","2025","Uninsured",60,57,0
+"survey_year","2023","Insured",858,847,0
+"survey_year","2024","Insured",930,920,0
+"survey_year","2025","Insured",667,661,0
+"education","Below high school","Uninsured",19,17,0
+"education","High school or GED","Uninsured",78,76,0
+"education","Beyond high school","Uninsured",99,97,0
+"education","Below high school","Insured",199,195,0
+"education","High school or GED","Insured",657,651,0
+"education","Beyond high school","Insured",1599,1582,0
+"us_born","Yes","Uninsured",152,149,0
+"us_born","No","Uninsured",44,42,0
+"us_born","Yes","Insured",2234,2218,0
+"us_born","No","Insured",221,218,0
+"region","Northeast","Uninsured",20,18,0
+"region","Midwest","Uninsured",52,50,0
+"region","South","Uninsured",83,80,0
+"region","West","Uninsured",41,38,0
+"region","Northeast","Insured",353,344,0
+"region","Midwest","Insured",550,539,0
+"region","South","Insured",896,878,0
+"region","West","Insured",656,645,0

@@ -1,0 +1,41 @@
+"variable","insurance","level","n","weighted_pct"
+"age_group","Uninsured","18–34",86,54.0745730237742
+"age_group","Insured","18–34",545,33.5955848108964
+"age_group","Uninsured","35–49",67,29.9473511164552
+"age_group","Insured","35–49",487,21.7446157769245
+"age_group","Uninsured","50–64",41,15.0834620364891
+"age_group","Insured","50–64",535,19.8184493657218
+"age_group","Uninsured","65+",2,0.894613823281455
+"age_group","Insured","65+",888,24.8413500464574
+"sex","Uninsured","Male",91,45.7583748694637
+"sex","Insured","Male",1011,43.9075376405372
+"sex","Uninsured","Female",105,54.2416251305363
+"sex","Insured","Female",1444,56.0924623594628
+"hispanic","Uninsured","Yes",48,28.0479151650684
+"hispanic","Insured","Yes",286,13.6058699988164
+"hispanic","Uninsured","No",148,71.9520848349316
+"hispanic","Insured","No",2169,86.3941300011836
+"survey_year","Uninsured","2023",59,27.9209562869052
+"survey_year","Insured","2023",858,34.7436595094817
+"survey_year","Uninsured","2024",77,32.7645653844553
+"survey_year","Insured","2024",930,33.871236178248
+"survey_year","Uninsured","2025",60,39.3144783286395
+"survey_year","Insured","2025",667,31.3851043122703
+"education","Uninsured","Below high school",19,11.9357968031153
+"education","Insured","Below high school",199,9.54530013448539
+"education","Uninsured","High school or GED",78,45.7635651209714
+"education","Insured","High school or GED",657,27.8402838658153
+"education","Uninsured","Beyond high school",99,42.3006380759134
+"education","Insured","Beyond high school",1599,62.6144159996994
+"us_born","Uninsured","Yes",152,78.3775310841738
+"us_born","Insured","Yes",2234,90.2769766324708
+"us_born","Uninsured","No",44,21.6224689158262
+"us_born","Insured","No",221,9.72302336752923
+"region","Uninsured","Northeast",20,8.61670496026199
+"region","Insured","Northeast",353,14.7948058571451
+"region","Uninsured","Midwest",52,20.6884137200706
+"region","Insured","Midwest",550,20.7365546969123
+"region","Uninsured","South",83,51.7586579498768
+"region","Insured","South",896,37.7107691243951
+"region","Uninsured","West",41,18.9362233697906
+"region","Insured","West",656,26.7578703215475

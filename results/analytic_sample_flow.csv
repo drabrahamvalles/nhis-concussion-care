@@ -1,0 +1,10 @@
+"survey_year","insurance","adult_file_records","excluded_adult_status","excluded_both_symptom_answers_no","excluded_symptom_status_indeterminate","excluded_unknown_insurance","excluded_invalid_evaluation_code","excluded_blank_evaluation","excluded_missing_covariate","analytic_records"
+"2023","Insured",27399,0,25623,901,0,3,0,14,858
+"2024","Insured",30218,0,28652,610,0,3,0,23,930
+"2025","Insured",22520,0,21261,582,0,2,0,8,667
+"2023","Uninsured",2031,0,1891,79,0,0,0,2,59
+"2024","Uninsured",2318,0,2189,51,0,0,0,1,77
+"2025","Uninsured",1626,0,1513,52,0,0,0,1,60
+"2023","Unknown",92,0,71,19,2,0,0,0,0
+"2024","Unknown",93,0,73,18,2,0,0,0,0
+"2025","Unknown",69,0,55,11,3,0,0,0,0

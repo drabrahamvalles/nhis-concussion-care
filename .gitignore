@@ -1,4 +1,5 @@
 /data/
+/private/
 .Rproj.user/
 .Rhistory
 .RData
