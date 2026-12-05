@@ -1,0 +1,3 @@
+"model","status","analytic_records","n_uninsured","n_insured","replicates","failed_fits","domain_df","mse","uninsured_no_evaluation_pct","insured_no_evaluation_pct","difference_pp","standard_error_pp","ci_lower_pp","ci_upper_pp","ci_width_pp","meets_precision_rule","reason","excluded_for_missing_race"
+"Baseline (Hispanic origin)","estimated",2651,196,2455,1297,0,994,FALSE,65.5293987585319,56.5240350780969,9.00536368043502,4.87215271435168,-0.555521932444011,18.566249293314,19.1217712257581,TRUE,"",0
+"Race and Hispanic origin","estimated",2651,196,2455,1297,0,994,FALSE,65.5293987564792,56.8873778302451,8.64202092623406,4.85136605701418,-0.878073918224963,18.1621157706931,19.040189688918,TRUE,"",0

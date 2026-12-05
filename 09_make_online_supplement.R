@@ -167,4 +167,92 @@ supplement <- c(
     "Differences in model-estimated probabilities are standardized to the uninsured adults in each analysis. Confidence limits and widths are rounded to one decimal. The prespecified precision limit of 20 pp uses the unrounded interval width. pp, percentage points. CI, confidence interval."
   )
 )
+# Additional analyses for the online supplement.
+format_ci <- function(estimate, lower, upper) {
+  sprintf("%.2f (%.2f to %.2f)", estimate, lower, upper)
+}
+
+annual <- read.csv(file.path(
+  "results", "10_year_contrasts", "year_contrasts.csv"
+))
+annual <- subset(annual, contrast != "pooled_complete_case")
+stopifnot(
+  nrow(annual) == 12L,
+  all(annual$status == "estimated"),
+  all(annual$failed_replicates == 0)
+)
+
+annual_rows <- with(annual, cbind(
+  contrast,
+  ifelse(method == "crude", "Unadjusted", "Adjusted"),
+  format_ci(estimate_pp, lower_95_pp, upper_95_pp)
+))
+
+income_mi <- read_result("income_mi_summary")
+income_fits <- read_result("income_mi_by_imputation")
+race <- read_result("race_sensitivity_summary")
+race_base <- subset(race, model == "Baseline (Hispanic origin)")
+race_full <- subset(race, model == "Race and Hispanic origin")
+
+stopifnot(
+  nrow(income_mi) == 1L,
+  income_mi$imputations == 10L,
+  nrow(income_fits) == income_mi$imputations,
+  all(income_fits$status == "estimated"),
+  all(income_fits$failed_fits == 0),
+  nrow(race_base) == 1L,
+  nrow(race_full) == 1L,
+  all(race$status == "estimated"),
+  all(race$failed_fits == 0),
+  race_base$analytic_records == race_full$analytic_records
+)
+
+extra_rows <- rbind(
+  c(
+    "Family income, 10 multiple imputations",
+    count(income_mi$analytic_records),
+    sprintf("%.2f", income_mi$baseline_difference_pp),
+    format_ci(income_mi$difference_pp,
+              income_mi$lower_95_pp, income_mi$upper_95_pp),
+    count(sum(income_fits$failed_fits))
+  ),
+  c(
+    "Race and Hispanic origin",
+    count(race_full$analytic_records),
+    sprintf("%.2f", race_base$difference_pp),
+    format_ci(race_full$difference_pp,
+              race_full$ci_lower_pp, race_full$ci_upper_pp),
+    count(race_full$failed_fits)
+  )
+)
+
+supplement <- c(
+  supplement,
+  markdown_table(
+    "Table S7. Exploratory within-year and between-year contrasts",
+    c("Contrast", "Model", "Difference, pp (95% CI)"),
+    annual_rows,
+    paste(
+      "Within-year differences are uninsured minus insured.",
+      "Between-year contrasts subtract the earlier year's difference",
+      "from the later year's difference.",
+      "Adjusted estimates were standardized to uninsured adults in each year.",
+      "Unadjusted and adjusted estimates use the same complete-case sample."
+    )
+  ),
+  markdown_table(
+    "Table S8. Sensitivity analyses for imputed income and race and Hispanic origin",
+    c("Sensitivity", "Total, n", "Base model, pp",
+      "Expanded model, pp (95% CI)", "Failed fits"),
+    extra_rows,
+    paste(
+      "Each base model was fitted in the same sample as its expanded model.",
+      "The income model added family income relative to the poverty threshold",
+      "without adding employment. Estimates from 10 imputations were combined",
+      "using Rubin's rules.",
+      "The race sensitivity replaced the binary Hispanic ethnicity covariate",
+      "with the seven-category NHIS race and Hispanic origin recode (HISPALLP_A)."
+    )
+  )
+)
 writeLines(enc2utf8(supplement), "docs/online_supplement.md", useBytes = TRUE)

@@ -1,0 +1,37 @@
+"SRVY_YR","insurance","profile","n"
+"2023","Uninsured","Both domains",17
+"2024","Uninsured","Both domains",33
+"2025","Uninsured","Both domains",19
+"2023","Insured","Both domains",292
+"2024","Insured","Both domains",348
+"2025","Insured","Both domains",238
+"2023","Unknown","Both domains",1
+"2024","Unknown","Both domains",2
+"2025","Unknown","Both domains",0
+"2023","Uninsured","Headache/sensory/balance/mood only",25
+"2024","Uninsured","Headache/sensory/balance/mood only",24
+"2025","Uninsured","Headache/sensory/balance/mood only",26
+"2023","Insured","Headache/sensory/balance/mood only",323
+"2024","Insured","Headache/sensory/balance/mood only",326
+"2025","Insured","Headache/sensory/balance/mood only",229
+"2023","Unknown","Headache/sensory/balance/mood only",1
+"2024","Unknown","Headache/sensory/balance/mood only",0
+"2025","Unknown","Headache/sensory/balance/mood only",0
+"2023","Uninsured","LOC/confusion/memory only",19
+"2024","Uninsured","LOC/confusion/memory only",20
+"2025","Uninsured","LOC/confusion/memory only",14
+"2023","Insured","LOC/confusion/memory only",257
+"2024","Insured","LOC/confusion/memory only",280
+"2025","Insured","LOC/confusion/memory only",208
+"2023","Unknown","LOC/confusion/memory only",0
+"2024","Unknown","LOC/confusion/memory only",0
+"2025","Unknown","LOC/confusion/memory only",3
+"2023","Uninsured","One positive, other response indeterminate",0
+"2024","Uninsured","One positive, other response indeterminate",1
+"2025","Uninsured","One positive, other response indeterminate",2
+"2023","Insured","One positive, other response indeterminate",3
+"2024","Insured","One positive, other response indeterminate",2
+"2025","Insured","One positive, other response indeterminate",2
+"2023","Unknown","One positive, other response indeterminate",0
+"2024","Unknown","One positive, other response indeterminate",0
+"2025","Unknown","One positive, other response indeterminate",0

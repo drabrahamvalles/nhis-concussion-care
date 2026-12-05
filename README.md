@@ -4,7 +4,7 @@ This study uses the National Health Interview Survey (NHIS) to estimate how ofte
 
 ## Project status
 
-In the 2023–2024 pilot, 139 eligible adults without health insurance gave a valid answer to the evaluation question. That unweighted count was below the protocol threshold of 216, so we added the 2025 cycle. It contributed 61 more eligible adults without health insurance who gave a valid answer, bringing the total to 200. As planned, the primary analysis used 2023–2025, and one sensitivity analysis used 2023–2024. The [primary analysis](results/primary_analysis.csv) and sensitivity results are in `results/`.
+In the 2023–2024 pilot, 139 eligible adults without health insurance gave a valid answer to the evaluation question. That unweighted count was below the protocol threshold of 216, so we added the 2025 cycle. It contributed 61 more eligible adults without health insurance who gave a valid answer, bringing the total to 200. As the protocol specifies when the count stays below 216, we kept all three cycles. The protocol (drafted December 2 and closed December 3, 2026) and amendment v2.1, which records the derivation of 216, are in [`protocol/`](protocol/). The primary analysis used 2023–2025, and one sensitivity analysis used 2023–2024. The [primary analysis](results/primary_analysis.csv) and sensitivity results are in `results/`.
 
 ## Reproduce the 2023–2024 pilot
 
@@ -18,8 +18,10 @@ The script reproduces the count of 139 and writes a summary of missing covariate
 
 1. Download the 2025 Sample Adult CSV from the NHIS documentation page above and save it as `data/adult25.csv` alongside the 2023 and 2024 files.
 2. In R, install the required packages with `install.packages(c("survey", "detectseparation"))`.
-3. From the project root, run the scripts numbered 03 through 06, then `08_run_additional_sensitivities.R`. The scripts write aggregate results and fit diagnostics to `results/`.
-4. Create a `docs` folder in the project root, then run `07_make_manuscript_table.R` and `09_make_online_supplement.R` to generate the Markdown tables from the saved results.
+3. From the project root, run in this order: `03_check_replicate_coverage.R`, `04_run_primary_analysis.R`, `05_run_sensitivity_2023_2024.R`, `06_run_sensitivity_age_18_64.R`, `08_run_additional_sensitivities.R`, `10_run_year_contrasts.R` (crude and adjusted year-specific contrasts), `11_run_income_mi.R` (multiply imputed income; also needs the Adultinc files in `data/`), `12_run_race_sensitivity.R` and `13_supplement_descriptives.R`. The scripts write aggregate results and fit diagnostics to `results/`.
+4. Create a `docs` folder in the project root (`dir.create("docs")`), then run `07_make_manuscript_table.R` and `09_make_online_supplement.R` to generate the Markdown tables from the saved results.
+
+An archived release is available at [PENDIENTE: DOI de Zenodo].
 
 ## License
 

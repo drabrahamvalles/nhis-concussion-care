@@ -1,0 +1,2 @@
+"status","analytic_records","n_uninsured","n_insured","replicates","failed_fits","domain_df","mse","uninsured_no_evaluation_pct","insured_no_evaluation_pct","difference_pp","standard_error_pp","ci_lower_pp","ci_upper_pp","ci_width_pp","meets_precision_rule","reason"
+"estimated",2651,196,2455,1297,0,994,FALSE,65.529398758539,56.4605358213097,9.06886293722925,4.83032147234018,-0.409934994215133,18.5476608686736,18.9575958628888,TRUE,""

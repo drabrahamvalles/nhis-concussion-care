@@ -1,0 +1,29 @@
+"race_ethnicity","insurance","no_evaluation","n"
+"Hispanic","Uninsured","0",14
+"Non-Hispanic White only","Uninsured","0",36
+"Non-Hispanic Black/African American only","Uninsured","0",9
+"Non-Hispanic Asian only","Uninsured","0",2
+"Non-Hispanic American Indian or Alaska Native only","Uninsured","0",1
+"Non-Hispanic American Indian or Alaska Native and another race","Uninsured","0",0
+"Other single and multiple races","Uninsured","0",2
+"Hispanic","Insured","0",127
+"Non-Hispanic White only","Insured","0",835
+"Non-Hispanic Black/African American only","Insured","0",106
+"Non-Hispanic Asian only","Insured","0",21
+"Non-Hispanic American Indian or Alaska Native only","Insured","0",12
+"Non-Hispanic American Indian or Alaska Native and another race","Insured","0",15
+"Other single and multiple races","Insured","0",8
+"Hispanic","Uninsured","1",34
+"Non-Hispanic White only","Uninsured","1",80
+"Non-Hispanic Black/African American only","Uninsured","1",9
+"Non-Hispanic Asian only","Uninsured","1",3
+"Non-Hispanic American Indian or Alaska Native only","Uninsured","1",2
+"Non-Hispanic American Indian or Alaska Native and another race","Uninsured","1",1
+"Other single and multiple races","Uninsured","1",3
+"Hispanic","Insured","1",159
+"Non-Hispanic White only","Insured","1",944
+"Non-Hispanic Black/African American only","Insured","1",121
+"Non-Hispanic Asian only","Insured","1",49
+"Non-Hispanic American Indian or Alaska Native only","Insured","1",14
+"Non-Hispanic American Indian or Alaska Native and another race","Insured","1",21
+"Other single and multiple races","Insured","1",23

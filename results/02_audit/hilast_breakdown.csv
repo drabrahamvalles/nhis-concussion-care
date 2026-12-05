@@ -1,0 +1,67 @@
+"SRVY_YR","hilast_universe","hilast","n"
+"2023","FALSE","1 to less than 2 years",0
+"2024","FALSE","1 to less than 2 years",0
+"2025","FALSE","1 to less than 2 years",0
+"2023","TRUE","1 to less than 2 years",12
+"2024","TRUE","1 to less than 2 years",10
+"2025","TRUE","1 to less than 2 years",5
+"2023","FALSE","10 years or more",0
+"2024","FALSE","10 years or more",0
+"2025","FALSE","10 years or more",0
+"2023","TRUE","10 years or more",7
+"2024","TRUE","10 years or more",5
+"2025","TRUE","10 years or more",6
+"2023","FALSE","2 to less than 3 years",0
+"2024","FALSE","2 to less than 3 years",0
+"2025","FALSE","2 to less than 3 years",0
+"2023","TRUE","2 to less than 3 years",3
+"2024","TRUE","2 to less than 3 years",6
+"2025","TRUE","2 to less than 3 years",3
+"2023","FALSE","3 to less than 5 years",0
+"2024","FALSE","3 to less than 5 years",0
+"2025","FALSE","3 to less than 5 years",0
+"2023","TRUE","3 to less than 5 years",4
+"2024","TRUE","3 to less than 5 years",8
+"2025","TRUE","3 to less than 5 years",3
+"2023","FALSE","5 to less than 10 years",0
+"2024","FALSE","5 to less than 10 years",0
+"2025","FALSE","5 to less than 10 years",0
+"2023","TRUE","5 to less than 10 years",8
+"2024","TRUE","5 to less than 10 years",7
+"2025","TRUE","5 to less than 10 years",5
+"2023","FALSE","Blank outside universe",0
+"2024","FALSE","Blank outside universe",1
+"2025","FALSE","Blank outside universe",0
+"2023","TRUE","Blank outside universe",0
+"2024","TRUE","Blank outside universe",0
+"2025","TRUE","Blank outside universe",0
+"2023","FALSE","Don't know",0
+"2024","FALSE","Don't know",0
+"2025","FALSE","Don't know",0
+"2023","TRUE","Don't know",1
+"2024","TRUE","Don't know",0
+"2025","TRUE","Don't know",0
+"2023","FALSE","Less than 1 year",0
+"2024","FALSE","Less than 1 year",0
+"2025","FALSE","Less than 1 year",0
+"2023","TRUE","Less than 1 year",19
+"2024","TRUE","Less than 1 year",36
+"2025","TRUE","Less than 1 year",29
+"2023","FALSE","Never",0
+"2024","FALSE","Never",0
+"2025","FALSE","Never",0
+"2023","TRUE","Never",4
+"2024","TRUE","Never",5
+"2025","TRUE","Never",4
+"2023","FALSE","Not ascertained",0
+"2024","FALSE","Not ascertained",0
+"2025","FALSE","Not ascertained",0
+"2023","TRUE","Not ascertained",2
+"2024","TRUE","Not ascertained",0
+"2025","TRUE","Not ascertained",6
+"2023","FALSE","Refused",0
+"2024","FALSE","Refused",0
+"2025","FALSE","Refused",0
+"2023","TRUE","Refused",1
+"2024","TRUE","Refused",0
+"2025","TRUE","Refused",0

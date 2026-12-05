@@ -2,12 +2,14 @@
 files <- c(
   "primary_analysis.csv",
   "sensitivity_2023_2024.csv",
-  "sensitivity_age_18_64.csv"
+  "sensitivity_age_18_64.csv",
+  "sensitivity_stable_coverage.csv"
 )
 labels <- c(
   "Primary analysis, 2023–2025",
   "2023–2024 only",
-  "Ages 18–64, 2023–2025"
+  "Ages 18–64, 2023–2025",
+  "Stable coverage, 2023–2025*"
 )
 
 rows <- Map(function(file, label) {
@@ -29,22 +31,23 @@ rows <- Map(function(file, label) {
 }, files, labels)
 
 table_lines <- c(
-  "# Table 1. Estimated probability of no professional evaluation under each insurance status, standardized to uninsured adults with concussion symptoms in the United States, 2023–2025",
+  "**Table 1.** Standardized percentage with no professional evaluation among adults with concussion symptoms, by insurance status at interview, standardized to uninsured adults in each analytic sample, United States, 2023–2025",
   "",
   paste0(
     "| Analysis | Total, n | Uninsured, n ",
-    "| If uninsured, % | If insured, % ",
-    "| Adjusted difference, pp (95% CI) | CI width, pp |"
+    "| Standardized % with no evaluation: uninsured | Standardized % with no evaluation: insured ",
+    "| Difference, pp (95% CI) | CI width, pp |"
   ),
   "|---|---:|---:|---:|---:|---:|---:|",
   unlist(rows, use.names = FALSE),
   "",
   paste(
-    "Counts are unweighted. Both percentages are model estimates for the same uninsured adults in each sample.",
-    "Insurance status is set to uninsured or insured in the model, with other characteristics held fixed.",
-    "Differences are uninsured minus insured, in percentage points (pp), and describe an association with insurance status at interview.",
-    "The 95% confidence intervals (CIs) use stratified jackknife replicates built from NHIS strata and primary sampling units",
-    "and a t distribution with domain degrees of freedom. The protocol set a maximum CI width of 20 pp."
+    "Counts are unweighted. Percentages are covariate-adjusted, model-standardized estimates for the uninsured adults in each sample",
+    "and describe an association with insurance status at interview. Differences are uninsured minus insured, in percentage points (pp).",
+    "95% confidence intervals (CIs) use stratified jackknife replicates and a t distribution.",
+    "Differences and widths were calculated from unrounded values.",
+    "*The analysis in which insurance at interview corresponds to insurance at injury; it has its own target population",
+    "and conditions on coverage history reported after injury."
   )
 )
 output <- file.path("docs", "manuscript_results_table.md")

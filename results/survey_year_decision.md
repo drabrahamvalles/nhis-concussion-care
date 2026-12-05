@@ -1,13 +1,26 @@
 # NHIS survey year decision
 
-- Decision date: December 2, 2026
-- Pilot survey years: 2023–2024
-- The pilot counted 139 eligible adults without health insurance who gave a valid response to `TBIEVAL_A`. This count was unweighted.
-- The protocol set a threshold of 216 before the pilot. Since 139 was below that threshold, the primary analysis will use NHIS 2023–2025.
-- The sensitivity analysis will use NHIS 2023–2024.
+## Protocol rule (internal protocol v2: drafted December 2, 2026, before the pilot; closed December 3, 2026, before the primary analysis)
 
-## Pilot extension to 2025
+- Count, unweighted, eligible uninsured adults (`NOTCOV_A = 1`) with a valid `TBIEVAL_A` response (code 1 or 2) in 2023–2024, without tabulating yes and no answers by insurance.
+- At least 216: keep 2023–2024 as the primary analysis.
+- Fewer than 216: pool 2023–2025 as the primary analysis and repeat it in 2023–2024 as a sensitivity analysis.
+- Fewer than 216 even with 2025: keep the three cycles and report the contrast if estimable.
+- The threshold selects cycles; precision is judged by the 95% CI of the adjusted difference (maximum width 20 percentage points).
 
-- December 2, 2026: The 2025 cycle added 61 eligible adults without health insurance who gave a valid answer, for a total of 200 across 2023–2025. Under protocol v2, the primary analysis retains all three years when the pooled count remains below 216.
-- The pilot counted both valid evaluation responses together. It did not tabulate the yes and no responses by insurance coverage.
-- The extension was first run in the R console. `02_pilot_2025.R` reproduces it and records the run time, input file checksums, and R session details.
+## Amendment v2.1 (December 5, 2026): derivation of 216
+
+- n = 1.96² × 0.50 × 0.50 × 2.25 / 0.10² = 216.1, rounded to 216 (expected proportion 0.50, 95% confidence, ±10 percentage points, planning design effect 2.25, an assumption rather than an estimate).
+- This derivation was the basis of the threshold but was not written in v2. Strict rounding up gives 217; no decision changes.
+
+## Pilot, 2023–2024 (December 2, 2026)
+
+- 139 eligible uninsured adults with a valid evaluation response (unweighted; `01_run_pilot.R`, `results/pilot_count.csv`).
+- Because 139 < 216, the primary analysis uses 2023–2025 and the sensitivity analysis uses 2023–2024.
+
+## Extension to 2025 (December 3, 2026)
+
+- The scripted extension (`02_pilot_2025.R`) ran on 2026-12-03 at 16:32 UTC (`results/pilot_count_2025.csv`). An earlier console run on December 2 was not saved.
+- The 2025 cycle added 61 adults, for 200 across 2023–2025. Because 200 < 216, the three cycles were kept, as the protocol specifies.
+
+Both protocol versions and the amendment are in `protocol/`.

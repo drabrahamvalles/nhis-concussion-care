@@ -1,0 +1,2 @@
+"analytic_records","n_uninsured","n_insured","imputations","baseline_difference_pp","difference_pp","change_from_baseline_pp","within_variance","between_variance","standard_error_pp","df","lower_95_pp","upper_95_pp"
+2651,196,2455,10,9.00536368043502,8.96636056081381,-0.0390031196212135,23.4057882521672,0.0277049206913045,4.84110149293811,990.531687100399,-0.533632133210043,18.4663532548377

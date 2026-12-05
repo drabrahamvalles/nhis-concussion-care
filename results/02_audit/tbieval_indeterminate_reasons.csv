@@ -1,0 +1,46 @@
+"SRVY_YR","insurance","evaluation","n"
+"2023","Uninsured","Refused",0
+"2024","Uninsured","Refused",0
+"2025","Uninsured","Refused",0
+"2023","Insured","Refused",0
+"2024","Insured","Refused",1
+"2025","Insured","Refused",0
+"2023","Unknown","Refused",0
+"2024","Unknown","Refused",0
+"2025","Unknown","Refused",0
+"2023","Uninsured","Not ascertained",0
+"2024","Uninsured","Not ascertained",0
+"2025","Uninsured","Not ascertained",0
+"2023","Insured","Not ascertained",1
+"2024","Insured","Not ascertained",0
+"2025","Insured","Not ascertained",0
+"2023","Unknown","Not ascertained",0
+"2024","Unknown","Not ascertained",0
+"2025","Unknown","Not ascertained",0
+"2023","Uninsured","Don't know",0
+"2024","Uninsured","Don't know",0
+"2025","Uninsured","Don't know",0
+"2023","Insured","Don't know",2
+"2024","Insured","Don't know",2
+"2025","Insured","Don't know",2
+"2023","Unknown","Don't know",0
+"2024","Unknown","Don't know",0
+"2025","Unknown","Don't know",0
+"2023","Uninsured","Blank in universe",0
+"2024","Uninsured","Blank in universe",0
+"2025","Uninsured","Blank in universe",0
+"2023","Insured","Blank in universe",0
+"2024","Insured","Blank in universe",0
+"2025","Insured","Blank in universe",0
+"2023","Unknown","Blank in universe",0
+"2024","Unknown","Blank in universe",0
+"2025","Unknown","Blank in universe",0
+"2023","Uninsured","Unexpected code",0
+"2024","Uninsured","Unexpected code",0
+"2025","Uninsured","Unexpected code",0
+"2023","Insured","Unexpected code",0
+"2024","Insured","Unexpected code",0
+"2025","Insured","Unexpected code",0
+"2023","Unknown","Unexpected code",0
+"2024","Unknown","Unexpected code",0
+"2025","Unknown","Unexpected code",0

@@ -1,0 +1,35 @@
+"survey_year","insurance","pattern","n"
+"2023","Insured","Probable question: Don't know; possible question: Don't know",3
+"2024","Insured","Probable question: Don't know; possible question: Don't know",2
+"2025","Insured","Probable question: Don't know; possible question: Don't know",5
+"2024","Uninsured","Probable question: Don't know; possible question: Don't know",1
+"2025","Uninsured","Probable question: Don't know; possible question: Don't know",1
+"2023","Insured","Probable question: Don't know; possible question: No",6
+"2024","Insured","Probable question: Don't know; possible question: No",4
+"2025","Insured","Probable question: Don't know; possible question: No",2
+"2023","Insured","Probable question: No; possible question: Don't know",5
+"2024","Insured","Probable question: No; possible question: Don't know",7
+"2025","Insured","Probable question: No; possible question: Don't know",3
+"2025","Uninsured","Probable question: No; possible question: Don't know",1
+"2025","Unknown insurance","Probable question: No; possible question: Don't know",1
+"2023","Insured","Probable question: No; possible question: Not ascertained",2
+"2024","Insured","Probable question: No; possible question: Not ascertained",3
+"2023","Insured","Probable question: No; possible question: Refused",3
+"2024","Insured","Probable question: No; possible question: Refused",1
+"2025","Insured","Probable question: No; possible question: Refused",2
+"2023","Insured","Probable question: Not ascertained; possible question: Not ascertained",868
+"2024","Insured","Probable question: Not ascertained; possible question: Not ascertained",583
+"2025","Insured","Probable question: Not ascertained; possible question: Not ascertained",558
+"2023","Uninsured","Probable question: Not ascertained; possible question: Not ascertained",79
+"2024","Uninsured","Probable question: Not ascertained; possible question: Not ascertained",50
+"2025","Uninsured","Probable question: Not ascertained; possible question: Not ascertained",50
+"2023","Unknown insurance","Probable question: Not ascertained; possible question: Not ascertained",18
+"2024","Unknown insurance","Probable question: Not ascertained; possible question: Not ascertained",17
+"2025","Unknown insurance","Probable question: Not ascertained; possible question: Not ascertained",10
+"2024","Insured","Probable question: Refused; possible question: No",1
+"2025","Insured","Probable question: Refused; possible question: No",1
+"2023","Insured","Probable question: Refused; possible question: Refused",14
+"2024","Insured","Probable question: Refused; possible question: Refused",9
+"2025","Insured","Probable question: Refused; possible question: Refused",11
+"2023","Unknown insurance","Probable question: Refused; possible question: Refused",1
+"2024","Unknown insurance","Probable question: Refused; possible question: Refused",1

@@ -1,0 +1,10 @@
+"group","history","n","denominator","pct"
+"Uninsured","Indeterminate (refused, not ascertained or don't know)",10,200,5
+"Uninsured","Last coverage <12 months ago",84,200,42
+"Uninsured","Last coverage >=12 months ago",92,200,46
+"Uninsured","Never covered",13,200,6.5
+"Uninsured","Outside question universe",1,200,0.5
+"Insured","Indeterminate (refused, not ascertained or don't know)",3,2500,0.1
+"Insured","No time without coverage",2360,2500,94.4
+"Insured","Outside question universe",2,2500,0.1
+"Insured","Time without coverage in previous 12 months",135,2500,5.4
