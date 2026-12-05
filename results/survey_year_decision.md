@@ -1,6 +1,6 @@
 # NHIS survey year decision
 
-## Protocol rule (internal protocol v2: drafted December 2, 2026, before the pilot; closed December 3, 2026, before the primary analysis)
+## Protocol rule (internal protocol v2: drafted December 2, 2026, before the pilot; closed December 3, 2026, after the pilot counts and before the primary analysis)
 
 - Count, unweighted, eligible uninsured adults (`NOTCOV_A = 1`) with a valid `TBIEVAL_A` response (code 1 or 2) in 2023–2024, without tabulating yes and no answers by insurance.
 - At least 216: keep 2023–2024 as the primary analysis.
@@ -23,4 +23,4 @@
 - The scripted extension (`02_pilot_2025.R`) ran on 2026-12-03 at 16:32 UTC (`results/pilot_count_2025.csv`). An earlier console run on December 2 was not saved.
 - The 2025 cycle added 61 adults, for 200 across 2023–2025. Because 200 < 216, the three cycles were kept, as the protocol specifies.
 
-Both protocol versions and the amendment are in `protocol/`.
+The draft and closed versions of protocol v2, amendment v2.1 and the consolidated record v2.2 are in `protocol/`.
