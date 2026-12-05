@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it using the metadata below."
+type: software
+title: "Health insurance and concussion evaluation among US adults: analysis code"
+abstract: >-
+  R code, aggregate results, internal protocol (version 2) and amendment 2.1
+  for a cross-sectional analysis of the 2023–2025 National Health Interview
+  Survey on lack of professional evaluation after concussion symptoms by
+  health insurance status at interview.
+authors:
+  - given-names: "Abraham Alejandro"
+    family-names: "Valles López"
+    email: "Dr.abrahamvalles@gmail.com"
+    affiliation: "Independent researcher, Monterrey, Nuevo León, Mexico"
+    orcid: "https://orcid.org/0009-0003-7731-5182"
+  - given-names: "José Alfonso"
+    family-names: "Meza Medina"
+    affiliation: "Independent researcher, Monterrey, Nuevo León, Mexico"
+version: "1.0.0"
+date-released: "2026-12-05"
+license: MIT
+repository-code: "https://github.com/drabrahamvalles/nhis-concussion-care"
+keywords:
+  - concussion
+  - traumatic brain injury
+  - health insurance
+  - National Health Interview Survey
+  - survey methods
