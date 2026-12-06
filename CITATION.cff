@@ -3,10 +3,10 @@ message: "If you use this code, please cite it using the metadata below."
 type: software
 title: "Health insurance and concussion evaluation among US adults: analysis code"
 abstract: >-
-  R code, aggregate results, internal protocol (version 2) and amendment 2.1
-  for a cross-sectional analysis of the 2023–2025 National Health Interview
-  Survey on lack of professional evaluation after concussion symptoms by
-  health insurance status at interview.
+  R code, aggregate results, internal protocol (version 2, draft and closed),
+  amendment 2.1 and consolidated record 2.2 for a cross-sectional analysis of
+  the 2023–2025 National Health Interview Survey on lack of professional
+  evaluation after concussion symptoms by health insurance status at interview.
 authors:
   - given-names: "Abraham Alejandro"
     family-names: "Valles López"
@@ -17,7 +17,7 @@ authors:
     family-names: "Meza Medina"
     affiliation: "Independent researcher, Monterrey, Nuevo León, Mexico"
 version: "1.0.0"
-date-released: "2026-12-05"
+date-released: "2026-12-06"
 license: MIT
 repository-code: "https://github.com/drabrahamvalles/nhis-concussion-care"
 keywords:
