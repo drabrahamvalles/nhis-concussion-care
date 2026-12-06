@@ -1,0 +1,2 @@
+"analytic_records","n_uninsured","n_insured","imputations","failed_fits","baseline_difference_pp","baseline_ci_lower_pp","baseline_ci_upper_pp","difference_pp","change_from_baseline_pp","within_variance","between_variance","standard_error_pp","df","lower_95_pp","upper_95_pp"
+2651,196,2455,10,0,9.00536368043502,-0.555521932444011,18.566249293314,9.00671425918593,0.00135057875090894,23.4623626305975,0.0267734964137887,4.84683540845495,990.590986251814,-0.504529755127765,18.5179582734996

@@ -31,23 +31,25 @@ rows <- Map(function(file, label) {
 }, files, labels)
 
 table_lines <- c(
-  "**Table 1.** Standardized percentage with no professional evaluation among adults with concussion symptoms, by insurance status at interview, standardized to uninsured adults in each analytic sample, United States, 2023–2025",
+  "**Table 1.** Percentage of adults with concussion symptoms who received no professional evaluation, by insurance status at interview, United States, 2023–2025",
   "",
   paste0(
     "| Analysis | Total, n | Uninsured, n ",
-    "| Standardized % with no evaluation: uninsured | Standardized % with no evaluation: insured ",
+    "| No evaluation, uninsured, observed % | No evaluation, insured, standardized to uninsured adults, % ",
     "| Difference, pp (95% CI) | CI width, pp |"
   ),
   "|---|---:|---:|---:|---:|---:|---:|",
   unlist(rows, use.names = FALSE),
   "",
   paste(
-    "Counts are unweighted. Percentages are covariate-adjusted, model-standardized estimates for the uninsured adults in each sample",
-    "and describe an association with insurance status at interview. Differences are uninsured minus insured, in percentage points (pp).",
+    "Counts are unweighted. For uninsured adults, the averaged model prediction equals the observed weighted percentage.",
+    "For insured adults, percentages are model predictions using the insured coefficient, averaged over the uninsured adults in each sample.",
+    "Differences describe an association with insurance status at interview.",
+    "Differences are uninsured minus insured, in percentage points (pp); differences and CI widths were calculated from unrounded values.",
     "95% confidence intervals (CIs) use stratified jackknife replicates and a t distribution.",
-    "Differences and widths were calculated from unrounded values.",
-    "*The analysis in which insurance at interview corresponds to insurance at injury; it has its own target population",
-    "and conditions on coverage history reported after injury."
+    "*Restricted to adults whose insurance status had not changed in the previous 12 months, so that insurance at interview matches insurance at injury.",
+    "This analysis has its own target population (103 uninsured adults), conditions on coverage history reported after injury,",
+    "and its CI exceeds the protocol's 20-point maximum width."
   )
 )
 output <- file.path("docs", "manuscript_results_table.md")

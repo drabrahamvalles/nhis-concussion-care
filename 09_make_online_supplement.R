@@ -143,7 +143,7 @@ supplement <- c(
   markdown_table(
     "Table S2. Weighted characteristics in the complete-case sample",
     c("Characteristic", "Uninsured, n (%)", "Insured, n (%)"), characteristic_rows,
-    "Counts are unweighted. Percentages use pooled adult weights within insurance group. No outcome comparison by Hispanic ethnicity was conducted."
+    "Counts are unweighted. Percentages use pooled adult weights within insurance group. The prespecified descriptive comparison by Hispanic ethnicity was not presented because it did not meet NCHS reliability standards (Supplemental results)."
   ),
   markdown_table(
     "Table S3. Missing covariates among eligible adults with a valid evaluation response",
@@ -225,33 +225,51 @@ extra_rows <- rbind(
     count(race_full$failed_fits)
   )
 )
-
+# Filas post hoc agregadas en los pasos 11 y 14
+income_emp <- read_result("income_employment_mi_summary")
+any_gap <- read_result("posthoc_any_gap")
+extra_rows <- rbind(
+  extra_rows,
+  c("Family income, 10 multiple imputations, plus employment",
+    count(income_emp$analytic_records), sprintf("%.2f", income_emp$baseline_difference_pp),
+    format_ci(income_emp$difference_pp, income_emp$lower_95_pp, income_emp$upper_95_pp),
+    count(income_emp$failed_fits)),
+  c("Any coverage gap in previous 12 months vs insured all year",
+    count(any_gap$analytic_records), "—",
+    format_ci(any_gap$difference_pp, any_gap$ci_lower_pp, any_gap$ci_upper_pp),
+    count(any_gap$failed_fits))
+)
 supplement <- c(
   supplement,
   markdown_table(
-    "Table S7. Exploratory within-year and between-year contrasts",
+    "Table S8. Exploratory within-year and between-year contrasts (post hoc)",
     c("Contrast", "Model", "Difference, pp (95% CI)"),
     annual_rows,
     paste(
       "Within-year differences are uninsured minus insured.",
-      "Between-year contrasts subtract the earlier year's difference",
-      "from the later year's difference.",
+      "Between-year contrasts subtract the earlier year's difference from the later year's difference.",
       "Adjusted estimates were standardized to uninsured adults in each year.",
-      "Unadjusted and adjusted estimates use the same complete-case sample."
+      "Each adjusted within-year estimate came from a separate logistic model for that year, with the primary",
+      "covariates except survey year, fitted with the pooled jackknife replicate weights; this lets every coefficient",
+      "differ by year, unlike the primary model, which has no interaction terms. Between-year contrasts were computed",
+      "within each replicate and used the degrees of freedom of the years involved.",
+      "Unadjusted and adjusted estimates use the same complete-case sample.",
+      "These post hoc contrasts were not in the protocol; we added them after a simulated peer review using AI tools."
     )
   ),
   markdown_table(
-    "Table S8. Sensitivity analyses for imputed income and race and Hispanic origin",
+    "Table S9. Post hoc sensitivity analyses",
     c("Sensitivity", "Total, n", "Base model, pp",
       "Expanded model, pp (95% CI)", "Failed fits"),
     extra_rows,
     paste(
       "Each base model was fitted in the same sample as its expanded model.",
-      "The income model added family income relative to the poverty threshold",
-      "without adding employment. Estimates from 10 imputations were combined",
-      "using Rubin's rules.",
-      "The race sensitivity replaced the binary Hispanic ethnicity covariate",
-      "with the seven-category NHIS race and Hispanic origin recode (HISPALLP_A)."
+      "The first income model added family income relative to the poverty threshold; the second added both income",
+      "and the employment recode (EMPWRKLSW1_A). Estimates from 10 imputations were combined using Rubin's rules.",
+      "The race sensitivity replaced the binary Hispanic ethnicity covariate with the seven-category NHIS race and",
+      "Hispanic origin recode (HISPALLP_A). In the coverage-gap analysis the exposure was redefined, so no base model",
+      "applies; estimates were standardized to the 325 adults with any coverage gap.",
+      "None of these analyses was in the protocol; they were added after a simulated peer review using AI tools."
     )
   )
 )
