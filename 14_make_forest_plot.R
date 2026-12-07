@@ -34,7 +34,7 @@ datos <- rbind(
        col_inf = "lower_95_pp", col_sup = "upper_95_pp"),                          # Paso 14
   leer("race_sensitivity_summary", "Race and Hispanic origin, 7 categories", "Post hoc",
        filtro = "Race and Hispanic origin"),
-  leer("posthoc_any_gap", "Any coverage gap vs insured all year", "Post hoc")   # Paso 11
+  leer("posthoc_any_gap", "Any coverage gap minus insured all year", "Post hoc")   # Paso 11
 )
 
 # Etiqueta final con el n del grupo estandarizado; el factor fija el orden de arriba hacia abajo
@@ -55,7 +55,7 @@ figura <- ggplot(datos, aes(x = diferencia, y = fila)) +
   scale_shape_manual(values = c(Primary = 23, Planned = 21, "Post hoc" = 21), name = NULL) +
   scale_fill_manual(values = c(Primary = "black", Planned = "black", "Post hoc" = "white"), name = NULL) +
   scale_x_continuous(breaks = seq(-10, 30, 10)) +
-  labs(x = "Difference in no professional evaluation, uninsured minus insured\n(percentage points)",
+  labs(x = "Adjusted difference in no professional evaluation\n(percentage points)",
        y = NULL) +                                  # "\n" parte el título en dos líneas
   theme_minimal(base_size = 9) +
   theme(panel.grid.minor = element_blank(),

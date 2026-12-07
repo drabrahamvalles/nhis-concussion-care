@@ -4,7 +4,7 @@ type: software
 title: "Health insurance and concussion evaluation among US adults: analysis code"
 abstract: >-
   R code, aggregate results, internal protocol (version 2, draft and closed),
-  amendment 2.1 and consolidated record 2.2 for a cross-sectional analysis of
+  amendment 2.1, consolidated record 2.2 and closing record 2.3 for a cross-sectional analysis of
   the 2023–2025 National Health Interview Survey on lack of professional
   evaluation after concussion symptoms by health insurance status at interview.
 authors:

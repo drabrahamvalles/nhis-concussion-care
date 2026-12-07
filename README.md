@@ -4,7 +4,7 @@ This study uses the National Health Interview Survey (NHIS) to estimate how ofte
 
 ## Protocol and project status
 
-The internal protocol (version 2) was drafted on December 2, 2026, before the pilot, and closed on December 3, 2026, after the pilot counts and before the primary analysis. It was not externally registered. The draft, the closed version, amendment v2.1 (derivation of the threshold of 216) and the consolidated record v2.2 (chronology, deviations and post hoc analyses) are in [`protocol/`](protocol/).
+The internal protocol (version 2) was drafted on December 2, 2026, before the pilot, and closed on December 3, 2026, after the pilot counts and before the primary analysis. It was not externally registered. The draft, the closed version, amendment v2.1 (derivation of the threshold of 216), the consolidated record v2.2 (chronology, deviations and post hoc analyses) and the closing record v2.3 (run dates and closure of the analysis) are in [`protocol/`](protocol/).
 
 In the 2023–2024 pilot, 139 eligible uninsured adults gave a valid answer to the evaluation question, below the threshold of 216, so the 2025 cycle was added (61 more, 200 in total). The primary analysis uses 2023–2025; a sensitivity analysis uses 2023–2024. The survey-year decision is recorded in [`results/survey_year_decision.md`](results/survey_year_decision.md).
 
@@ -19,12 +19,12 @@ Codebook versions used: 2023, 24 June 2024; 2024, 18 June 2025; 2025, 29 July 20
 
 ## Software
 
-## Software
 
 R 4.5.3 with the packages `survey` (4.5), `detectseparation` (0.4.0) and `ggplot2` (4.0.2). Install them with `install.packages(c("survey", "detectseparation", "ggplot2"))`. Open `nhis-concussion-care.Rproj` and run every script from the project root. Each analysis script saves its `sessionInfo()` to `results/`.
+
 ## Scripts and outputs
 
-Run in this order. Post hoc analyses were added after a simulated peer review using AI tools; scripts 15 and 17 were registered in protocol v2.2 before they were run.
+Run in this order. Post hoc analyses were added after a simulated peer review using AI tools; scripts 15 and 17 were registered in protocol v2.2 before they were run; script 20 was added later and is documented in the closing record v2.3.
 
 | Script | Purpose | Output used in |
 |---|---|---|
@@ -45,6 +45,7 @@ Run in this order. Post hoc analyses were added after a simulated peer review us
 | `17_run_income_employment_mi.R` | Post hoc: multiply imputed income plus employment | Table S9, Figure 1 |
 | `18_hispanic_descriptive.R` | Prespecified descriptive comparison by Hispanic ethnicity (NCHS reliability standards; not presented) | Supplemental results |
 | `19_check_indeterminate.R` | Pattern of missing symptom items (interrupted interviews) | Table S1 (note) |
+| `20_indeterminate_by_insurance.R` | Post hoc: indeterminate symptom screens by insurance status and year | Table S12 |
 | `07_make_manuscript_table.R` | Builds Table 1 from saved results | `docs/` |
 | `14_make_forest_plot.R` | Builds Figure 1 (PDF, TIFF, PNG) from saved results | `docs/` |
 | `09_make_online_supplement.R` | Builds supplementary tables from saved results | `docs/` |
