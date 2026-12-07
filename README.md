@@ -17,7 +17,7 @@ Download from the [NHIS documentation page](https://www.cdc.gov/nchs/nhis/docume
 
 Codebook versions used: 2023, 24 June 2024; 2024, 18 June 2025; 2025, 29 July 2026. NHIS files are not redistributed here.
 
-
+## Software
 
 R 4.5.3 with the packages `survey` (4.5), `detectseparation` (0.4.0) and `ggplot2` (4.0.2). Install them with `install.packages(c("survey", "detectseparation", "ggplot2"))`. Open `nhis-concussion-care.Rproj` and run every script from the project root. Each analysis script saves its `sessionInfo()` to `results/`.
 
