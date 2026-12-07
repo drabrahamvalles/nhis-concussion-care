@@ -17,7 +17,6 @@ Download from the [NHIS documentation page](https://www.cdc.gov/nchs/nhis/docume
 
 Codebook versions used: 2023, 24 June 2024; 2024, 18 June 2025; 2025, 29 July 2026. NHIS files are not redistributed here.
 
-## Software
 
 ## Software
 
