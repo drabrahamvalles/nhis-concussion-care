@@ -53,7 +53,7 @@ Scripts write aggregate results and fit logs to `results/`. Create `docs/` first
 
 ## How to cite
 
-Citation metadata are in [`CITATION.cff`](CITATION.cff); on GitHub, use **Cite this repository**. The release cited in the manuscript will be archived on Zenodo.
+Citation metadata are in [`CITATION.cff`](CITATION.cff); on GitHub, use **Cite this repository**. The release cited in the manuscript (v1.0.0) is archived at Zenodo: https://doi.org/10.5281/zenodo.24960472.
 
 ## License
 
